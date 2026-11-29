@@ -1,21 +1,19 @@
-# Hi there, I'm Bayron! 👋
+# Hi there, I'm Bayron 👋
 
-I am a **Junior QA Engineer** and **Software Developer** based in Costa Rica. I specialize in ensuring software quality while building robust applications with **React** and **C#**.
+Software Quality Assurance (QA) & UAT profile and mobile app builder based in Costa Rica. I focus on functional testing, user acceptance validation (UAT), and practical business apps built with React Native, Expo, TypeScript, and Firebase.
 
-### ⚡ Quick Bio
-- 🎓 **Technical Degree 3 in Software QA** (INA).
-- 🏆 **C# Expert Certified** & **Scrum Foundation Certified**.
-- 🗣️ **English Level: C1** (BELT & MET).
-- 🛠️ Currently focused on bridging the gap between manual testing and automated solutions.
+🔗 **Live Portfolio:** [bayron-vargas-portfolio.vercel.app](https://bayron-vargas-portfolio.vercel.app/)
 
-### 🛠️ Tech Stack
-- **Languages:** JavaScript, C#, SQL.
-- **Frontend:** React, React Native, HTML5, CSS3.
-- **Backend/Tools:** Firebase, REST APIs, Postman.
-- **QA:** Manual Testing, Regression, Bug Tracking (Jira/TestRail).
+### What I Focus On
+- **QA, UAT & Functional Validation:** Test cases, UAT support, bug reproduction/reporting, and E2E testing with Playwright.
+- **Practical Business & Mobile Apps:** Multi-business credit tracking, POS/SINPE Móvil payment tracking, and role-based workflows using AI-assisted development and review.
+- **Background:** Technical Degree in Software Quality Control, Scrum Foundation certified, and C1 English proficiency.
 
-### 📈 My Best Projects
-- [Soda Management App](https://github.com/DaMoNBVR/SinpeMovil-Soda-Patriarca) - A full-stack solution for business accounting
+### Core Stack
+- **Mobile & Web:** React, React Native, Expo, TypeScript, Tailwind CSS
+- **QA & Backend:** Playwright, Firebase / Firestore, SQL, Python, Power BI
 
----
-📫 **How to reach me:** [https://www.linkedin.com/in/bayron-alexander-vargas-redondo-510604289/] | Baironvargas0@gmail.com
+### Connect
+- **Portfolio:** [bayron-vargas-portfolio.vercel.app](https://bayron-vargas-portfolio.vercel.app/)
+- **LinkedIn:** [Bayron Alexander Vargas Redondo](https://www.linkedin.com/in/bayron-alexander-vargas-redondo-510604289/)
+- **Email:** baironvargas0@gmail.com
